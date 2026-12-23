@@ -5,3 +5,7 @@ littlefs.exe/
 .vscode/
 *.exe
 *.bin
+
+# flash visualizer: shim DLL built on first run, Python caches
+viz/build/
+__pycache__/

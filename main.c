@@ -499,13 +499,13 @@ int main(void)
 {
     // choose between QUIET and VERBOSE modes
     print_lfs_info((struct lfs_config *)&cfg);
-    if (basic(QUIET))
+    if (basic(VERBOSE))
         return 1;
-    if (multiple_files(QUIET))
+    if (multiple_files(VERBOSE))
         return 1;
-    if (file_metadata(QUIET))
+    if (file_metadata(VERBOSE))
         return 1;
-    if (simulate_binary_config_file(QUIET))
+    if (simulate_binary_config_file(VERBOSE))
         return 1;
     if (explore_folders(VERBOSE))
         return 1;
